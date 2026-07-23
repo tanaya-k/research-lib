@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ResearchLib</title>
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <div class="container">
+        <p class="eyebrow">Research Paper Library</p>
+        <h1>Discover papers, organize reading lists, and stay current.</h1>
+        <p class="subtitle">
+          A clean, extensible library front for researchers, students, and labs.
+        </p>
+        <a class="btn" href="#library">Browse Library</a>
+      </div>
+    </header>
+
+    <main class="container" id="library">
+      <section class="panel">
+        <div class="panel-header">
+          <h2>Featured Papers</h2>
+          <span id="paper-count">Loading...</span>
+        </div>
+        <div id="paper-list" class="card-grid"></div>
+      </section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>
